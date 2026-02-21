@@ -1,5 +1,5 @@
 // ── CONFIG ──
-const TOTAL_TAPS  = 9;   // taps to reach the needle
+const TOTAL_TAPS  = 10;  // taps to reach the needle
 const FADE_MS     = 800; // fade transition duration (must match CSS transition)
 
 // Timing for the reveal sequence (ms each step is visible before fading to next)
